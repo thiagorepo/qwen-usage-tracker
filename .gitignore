@@ -1,0 +1,12 @@
+# Plugin files
+*.local.md
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node
+node_modules/

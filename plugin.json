@@ -1,0 +1,9 @@
+{
+  "name": "qwen-usage-tracker",
+  "version": "0.1.0",
+  "description": "Track Qwen (DashScope) API usage including tokens, costs, and API calls",
+  "author": {
+    "name": "User",
+    "email": ""
+  }
+}
